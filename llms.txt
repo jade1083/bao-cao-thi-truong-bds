@@ -1,0 +1,18 @@
+# Báo cáo thị trường bất động sản hàng tháng (Torii)
+
+> Báo cáo tháng cho hai khu vực Hà Nội và TP.HCM, viết cho cán bộ và lãnh đạo ngân hàng. Mỗi kỳ có bản chữ, bảng số liệu kèm nguồn và nhật ký làm.
+
+## Quy trình
+- [1. Tổng quan và lịch hàng tháng](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/quy-trinh/1-tong-quan.md)
+- [2. Nguồn và số liệu](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/quy-trinh/2-nguon-va-so-lieu.md)
+- [3. Dự án: 11 mục](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/quy-trinh/3-du-an.md)
+- [4. Bố cục và cách viết](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/quy-trinh/4-trinh-bay.md)
+
+## Báo cáo
+- Bản tin thị trường bất động sản tháng 12/2026: Hà Nội và vùng lân cận (Bản chốt): [bản chữ](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/bao-cao/ha-noi/2026-12/bao-cao.md), [số liệu](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/bao-cao/ha-noi/2026-12/so-lieu.csv), [nhật ký](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/bao-cao/ha-noi/2026-12/nhat-ky.md), [trang web](https://jade1083.github.io/bao-cao-thi-truong-bds/bao-cao/ha-noi/2026-12/)
+
+## Dữ liệu dự án
+- [Dự án Hà Nội và vùng lân cận](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/du-lieu/du-an/du-an-ha-noi.md)
+- [Elyse Island](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/du-lieu/du-an/elyse-island.md)
+- [Izumi City](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/du-lieu/du-an/izumi-city.md)
+- [Mizuki Park](https://raw.githubusercontent.com/jade1083/bao-cao-thi-truong-bds/main/du-lieu/du-an/mizuki-park.md)
